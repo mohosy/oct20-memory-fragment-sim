@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Memory Fragment Sim</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <header>
+      <p class="eyebrow">Oct 20, 2025 Project</p>
+      <h1>Memory Fragment Sim</h1>
+      <p>Allocate and free variable-sized blocks to observe fragmentation patterns.</p>
+    </header>
+
+    <section class="controls">
+      <button id="alloc">Allocate</button>
+      <button id="free">Free Random</button>
+      <button id="compact">Compact</button>
+      <button id="reset">Reset</button>
+      <span id="stats">Used: 0% | Fragments: 1</span>
+    </section>
+
+    <canvas id="scene" width="1200" height="260" aria-label="memory bar"></canvas>
+    <pre id="log" class="log"></pre>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
